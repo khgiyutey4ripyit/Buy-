@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Robux Packs - Zean Crew</title>
+<style>
+body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f9f9f9; color:#333; }
+header { background:#111; color:#fff; padding:20px; text-align:center; }
+nav a { margin:0 10px; color:#fff; text-decoration:none; font-weight:bold; }
+nav a:hover { text-decoration:underline; }
+.products { display:grid; grid-template-columns:repeat(auto-fit, minmax(250px,1fr)); gap:20px; padding:20px; }
+.product { background:#fff; padding:15px; border-radius:10px; box-shadow:0 2px 6px rgba(0,0,0,0.1); text-align:center; }
+button { display:inline-block; margin-top:10px; padding:10px 15px; background:#28a745; color:#fff; border:none; border-radius:6px; cursor:pointer; }
+footer { background:#111; color:#fff; text-align:center; padding:10px; margin-top:20px;}
+</style>
+</head>
+<body>
+<header>
+<h1>💎 Robux Packs</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="robux.html">Robux</a>
+<a href="fruits.html">Fruits</a>
+<a href="bloxfruit.html">Bloxfruit Accounts</a>
+</nav>
+</header>
+
+<section class="products">
+
+<!-- Robux 1000 -->
+<div class="product">
+<h3>💎 1000 Robux</h3>
+<p>Price: $5 / ₹415 / NPR 625</p>
+<button class="paypal-btn" data-amount="5">Pay with PayPal</button>
+<button class="esewa-btn" data-amount="625">Pay with eSewa (NPR)</button>
+<button class="ime-btn" data-amount="625">Pay with Global IME (NPR)</button>
+</div>
+
+<!-- Robux 2000 -->
+<div class="product">
+<h3>💎 2000 Robux</h3>
+<p>Price: $10 / ₹830 / NPR 1250</p>
+<button class="paypal-btn" data-amount="10">Pay with PayPal</button>
+<button class="esewa-btn" data-amount="1250">Pay with eSewa (NPR)</button>
+<button class="ime-btn" data-amount="1250">Pay with Global IME (NPR)</button>
+</div>
+
+<!-- Robux 5000 -->
+<div class="product">
+<h3>💎 5000 Robux</h3>
+<p>Price: $20 / ₹1660 / NPR 2500</p>
+<button class="paypal-btn" data-amount="20">Pay with PayPal</button>
+<button class="esewa-btn" data-amount="2500">Pay with eSewa (NPR)</button>
+<button class="ime-btn" data-amount="2500">Pay with Global IME (NPR)</button>
+</div>
+
+<!-- Robux 7000 -->
+<div class="product">
+<h3>💎 7000 Robux</h3>
+<p>Price: $30 / ₹2490 / NPR 3750</p>
+<button class="paypal-btn" data-amount="30">Pay with PayPal</button>
+<button class="esewa-btn" data-amount="3750">Pay with eSewa (NPR)</button>
+<button class="ime-btn" data-amount="3750">Pay with Global IME (NPR)</button>
+</div>
+
+<!-- Robux 10000 -->
+<div class="product">
+<h3>💎 10000 Robux</h3>
+<p>Price: $40 / ₹3320 / NPR 5000</p>
+<button class="paypal-btn" data-amount="40">Pay with PayPal</button>
+<button class="esewa-btn" data-amount="5000">Pay with eSewa (NPR)</button>
+<button class="ime-btn" data-amount="5000">Pay with Global IME (NPR)</button>
+</div>
+
+<!-- Robux 12000 -->
+<div class="product">
+<h3>💎 12000 Robux</h3>
+<p>Price: $50 / ₹4150 / NPR 6250</p>
+<button class="paypal-btn" data-amount="50">Pay with PayPal</button>
+<button class="esewa-btn" data-amount="6250">Pay with eSewa (NPR)</button>
+<button class="ime-btn" data-amount="6250">Pay with Global IME (NPR)</button>
+</div>
+
+<!-- Robux 30000 -->
+<div class="product">
+<h3>💎 30000 Robux</h3>
+<p>Price: $100 / ₹8300 / NPR 12500</p>
+<button class="paypal-btn" data-amount="100">Pay with PayPal</button>
+<button class="esewa-btn" data-amount="12500">Pay with eSewa (NPR)</button>
+<button class="ime-btn" data-amount="12500">Pay with Global IME (NPR)</button>
+</div>
+
+</section>
+
+<script>
+// PayPal buttons
+document.querySelectorAll('.paypal-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const amount = btn.dataset.amount;
+    window.open(`https://www.paypal.me/bimashtamang50/${amount}`, '_blank');
+  });
+});
+
+// eSewa buttons
+document.querySelectorAll('.esewa-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const amount = btn.dataset.amount;
+    window.open(`https://esewa.com.np/#/home?amt=${amount}`, '_blank');
+  });
+});
+
+// Global IME buttons
+document.querySelectorAll('.ime-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const amount = btn.dataset.amount;
+    window.open(`https://www.globalimebank.com/payment?amt=${amount}`, '_blank');
+  });
+});
+</script>
+
+<footer>
+<p>&copy; 2025 Zean Crew Store | All Rights Reserved</p>
+</footer>
+</body>
+</html>
